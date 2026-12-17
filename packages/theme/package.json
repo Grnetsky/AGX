@@ -1,0 +1,28 @@
+{
+  "name": "@agx/theme",
+  "version": "0.1.0",
+  "description": "Default theme (CSS variables + tokens) shared by all AGX renderers.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./agx.css": "./agx.css"
+  },
+  "files": [
+    "dist",
+    "agx.css"
+  ],
+  "sideEffects": [
+    "*.css"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --clean && tsc -p tsconfig.build.json"
+  }
+}

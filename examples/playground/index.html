@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AGX Playground — one agent, three renderers</title>
+  </head>
+  <body>
+    <header class="top">
+      <div class="brand">
+        <strong>AGX</strong>
+        <span>Agent Experience Layer · one agent, three renderers</span>
+      </div>
+      <div class="controls">
+        <label>Transport
+          <select id="transport">
+            <option value="browser">In-browser demo agent (AG-UI events)</option>
+            <option value="http">AG-UI server (http://localhost:8787)</option>
+          </select>
+        </label>
+        <label>Language
+          <select id="lang">
+            <option value="en">English</option>
+            <option value="zh">中文</option>
+          </select>
+        </label>
+        <label>Theme
+          <select id="theme">
+            <option value="">Auto</option>
+            <option value="light">Light</option>
+            <option value="dark">Dark</option>
+          </select>
+        </label>
+        <button id="reset" class="agx-button agx-button--sm">New session</button>
+      </div>
+    </header>
+    <main class="grid">
+      <section class="panel">
+        <h2><span class="dot react"></span>React <code>@agx/react</code></h2>
+        <div id="react-root" class="host"></div>
+      </section>
+      <section class="panel">
+        <h2><span class="dot vue"></span>Vue <code>@agx/vue</code></h2>
+        <div id="vue-root" class="host"></div>
+      </section>
+      <section class="panel">
+        <h2><span class="dot wc"></span>Web Components <code>@agx/web-components</code></h2>
+        <agx-provider id="wc-provider">
+          <div class="stack">
+            <div class="bar"><agx-status></agx-status></div>
+            <agx-task></agx-task>
+            <agx-chat class="host"></agx-chat>
+          </div>
+        </agx-provider>
+      </section>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

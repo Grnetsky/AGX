@@ -1,0 +1,28 @@
+{
+  "name": "@agx/experience",
+  "version": "0.1.0",
+  "description": "AGX experience layer: framework-independent experience models (tool, message, interrupt, form, task...).",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --clean --sourcemap  && tsc -p tsconfig.build.json"
+  },
+  "dependencies": {
+    "@agx/core": "workspace:*"
+  },
+  "peerDependencies": {}
+}
