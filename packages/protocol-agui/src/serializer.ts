@@ -2,7 +2,7 @@
  * AGX → AG-UI: builds `RunAgentInput` from an AGX RunRequest.
  */
 
-import { stringifyResult, type MessageState, type RunRequest, type ToolCallState } from '@agx/core'
+import { stringifyResult, type MessageState, type RunRequest, type ToolCallState } from '@agx-js/core'
 import type { AGUIContentPart, AGUIMessage, AGUIToolCall, RunAgentInput } from './types'
 import { AGUI_PROTOCOL_VERSION } from './types'
 

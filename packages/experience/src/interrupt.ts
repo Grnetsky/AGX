@@ -4,7 +4,7 @@ import {
   type AGXCommand,
   type InterruptState,
   type ToolCallState,
-} from '@agx/core'
+} from '@agx-js/core'
 import { action, type ExperienceAction } from './actions'
 import { createExperience, defineExperience, type Dispatch, type ExperienceSource } from './base'
 import { normalizeFormSchema, type FormField } from './form'

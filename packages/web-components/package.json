@@ -1,5 +1,5 @@
 {
-  "name": "@agx/web-components",
+  "name": "@agx-js/web-components",
   "version": "0.1.0",
   "description": "Web Components renderer for AGX.",
   "license": "MIT",
@@ -22,8 +22,8 @@
     "build": "tsup src/index.ts --format esm,cjs --clean --sourcemap  && tsc -p tsconfig.build.json"
   },
   "dependencies": {
-    "@agx/core": "workspace:*",
-    "@agx/experience": "workspace:*"
+    "@agx-js/core": "workspace:*",
+    "@agx-js/experience": "workspace:*"
   },
   "peerDependencies": {}
 }

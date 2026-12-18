@@ -1,5 +1,5 @@
 {
-  "name": "@agx/core",
+  "name": "@agx-js/core",
   "version": "0.1.0",
   "description": "AGX core: framework-independent agent event processing, state, commands and middleware.",
   "license": "MIT",

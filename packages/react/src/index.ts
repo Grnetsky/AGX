@@ -1,5 +1,5 @@
 /**
- * @agx/react — React renderer for AGX.
+ * @agx-js/react — React renderer for AGX.
  */
 export * from './context'
 export * from './hooks'

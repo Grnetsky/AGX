@@ -1,5 +1,5 @@
 /**
- * @agx/experience — framework independent Experience Definitions.
+ * @agx-js/experience — framework independent Experience Definitions.
  */
 export * from './base'
 export * from './labels'

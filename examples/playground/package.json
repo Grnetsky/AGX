@@ -1,5 +1,5 @@
 {
-  "name": "@agx/playground",
+  "name": "@agx-js/playground",
   "private": true,
   "version": "0.1.0",
   "type": "module",
@@ -9,14 +9,14 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@agx/core": "workspace:*",
-    "@agx/devtools": "workspace:*",
-    "@agx/experience": "workspace:*",
-    "@agx/protocol-agui": "workspace:*",
-    "@agx/react": "workspace:*",
-    "@agx/theme": "workspace:*",
-    "@agx/vue": "workspace:*",
-    "@agx/web-components": "workspace:*",
+    "@agx-js/core": "workspace:*",
+    "@agx-js/devtools": "workspace:*",
+    "@agx-js/experience": "workspace:*",
+    "@agx-js/protocol-agui": "workspace:*",
+    "@agx-js/react": "workspace:*",
+    "@agx-js/theme": "workspace:*",
+    "@agx-js/vue": "workspace:*",
+    "@agx-js/web-components": "workspace:*",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "vue": "^3.5.47"

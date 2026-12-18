@@ -6,7 +6,7 @@
  *             └── search
  */
 
-import { buildSessionTree, type AGXEvent, type AgentState, type RunTreeNode } from '@agx/core'
+import { buildSessionTree, type AGXEvent, type AgentState, type RunTreeNode } from '@agx-js/core'
 
 export interface TimelineEntry {
   seq?: number

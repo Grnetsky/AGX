@@ -11,7 +11,7 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "dev:server": "node examples/server/server.mjs",
-    "dev:playground": "pnpm --filter @agx/playground dev",
+    "dev:playground": "pnpm --filter @agx-js/playground dev",
     "dev": "pnpm run dev:server & pnpm run dev:playground"
   },
   "devDependencies": {

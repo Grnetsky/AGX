@@ -6,7 +6,7 @@ import {
   type InterruptState,
   type RunStatus,
   type ToolCallState,
-} from '@agx/core'
+} from '@agx-js/core'
 import { action, type ExperienceAction } from './actions'
 import { createExperience, defineExperience, type ExperienceSource } from './base'
 import { getExperienceLabels, humanize } from './labels'
@@ -74,7 +74,7 @@ export function buildToolExperience(
   interrupt: InterruptState | undefined,
   ui: GenerativeUIState | undefined,
   runStatus: RunStatus | undefined,
-  dispatch: (c: import('@agx/core').AGXCommand) => Promise<void>,
+  dispatch: (c: import('@agx-js/core').AGXCommand) => Promise<void>,
 ): ToolExperience {
   const L = getExperienceLabels()
   const pendingInterrupt = interrupt?.status === 'pending' ? interrupt : undefined

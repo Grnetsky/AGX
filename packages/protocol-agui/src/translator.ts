@@ -15,7 +15,7 @@ import {
   type MessageContent,
   type MessageInit,
   type UIInit,
-} from '@agx/core'
+} from '@agx-js/core'
 import type { AGUIBaseEvent, AGUIContentPart, AGUIInterrupt, AGUIMessage } from './types'
 
 export type CustomEventMapper = (name: string, value: unknown, event: AGUIBaseEvent) => AGXEventInit[] | null | undefined

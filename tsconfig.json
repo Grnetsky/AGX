@@ -4,14 +4,14 @@
     "noEmit": true,
     "types": ["node"],
     "paths": {
-      "@agx/core": ["./packages/core/src/index.ts"],
-      "@agx/protocol-agui": ["./packages/protocol-agui/src/index.ts"],
-      "@agx/experience": ["./packages/experience/src/index.ts"],
-      "@agx/react": ["./packages/react/src/index.ts"],
-      "@agx/vue": ["./packages/vue/src/index.ts"],
-      "@agx/web-components": ["./packages/web-components/src/index.ts"],
-      "@agx/devtools": ["./packages/devtools/src/index.ts"],
-      "@agx/theme": ["./packages/theme/src/index.ts"]
+      "@agx-js/core": ["./packages/core/src/index.ts"],
+      "@agx-js/protocol-agui": ["./packages/protocol-agui/src/index.ts"],
+      "@agx-js/experience": ["./packages/experience/src/index.ts"],
+      "@agx-js/react": ["./packages/react/src/index.ts"],
+      "@agx-js/vue": ["./packages/vue/src/index.ts"],
+      "@agx-js/web-components": ["./packages/web-components/src/index.ts"],
+      "@agx-js/devtools": ["./packages/devtools/src/index.ts"],
+      "@agx-js/theme": ["./packages/theme/src/index.ts"]
     }
   },
   "include": ["./packages/*/src", "packages/*/test", "examples/playground/src"]

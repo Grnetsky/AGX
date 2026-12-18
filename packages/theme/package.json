@@ -1,5 +1,5 @@
 {
-  "name": "@agx/theme",
+  "name": "@agx-js/theme",
   "version": "0.1.0",
   "description": "Default theme (CSS variables + tokens) shared by all AGX renderers.",
   "license": "MIT",

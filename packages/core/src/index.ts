@@ -1,5 +1,5 @@
 /**
- * @agx/core — framework independent Agent Experience core.
+ * @agx-js/core — framework independent Agent Experience core.
  */
 export * from './state'
 export * from './errors'

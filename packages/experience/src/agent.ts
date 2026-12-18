@@ -1,4 +1,4 @@
-import { selectLastRun, selectPendingInterrupts, type AGXError, type AgentState, type AgentStatus } from '@agx/core'
+import { selectLastRun, selectPendingInterrupts, type AGXError, type AgentState, type AgentStatus } from '@agx-js/core'
 import { action, type ExperienceAction } from './actions'
 import { createExperience, defineExperience, type ExperienceSource } from './base'
 import { getExperienceLabels } from './labels'

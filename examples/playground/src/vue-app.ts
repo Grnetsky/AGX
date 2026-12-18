@@ -1,6 +1,6 @@
 import { createApp, defineComponent, h } from 'vue'
-import type { Agent } from '@agx/core'
-import { AgentChat, AgentStatus, AgentTask, AGXPlugin } from '@agx/vue'
+import type { Agent } from '@agx-js/core'
+import { AgentChat, AgentStatus, AgentTask, AGXPlugin } from '@agx-js/vue'
 
 const App = defineComponent({
   setup: () => () =>

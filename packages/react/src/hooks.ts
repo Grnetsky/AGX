@@ -10,7 +10,7 @@ import {
   type AGXCommand,
   type ClientTool,
   type VisibleMessageOptions,
-} from '@agx/core'
+} from '@agx-js/core'
 import {
   activityExperience,
   activityListExperience,
@@ -32,7 +32,7 @@ import {
   type ComposerOptions,
   type ExperienceDefinition,
   type FormSnapshot,
-} from '@agx/experience'
+} from '@agx-js/experience'
 import { useAgent } from './context'
 
 /* ------------------------------------------------------------------ */

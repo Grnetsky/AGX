@@ -1,5 +1,5 @@
 {
-  "name": "@agx/experience",
+  "name": "@agx-js/experience",
   "version": "0.1.0",
   "description": "AGX experience layer: framework-independent experience models (tool, message, interrupt, form, task...).",
   "license": "MIT",
@@ -22,7 +22,7 @@
     "build": "tsup src/index.ts --format esm,cjs --clean --sourcemap  && tsc -p tsconfig.build.json"
   },
   "dependencies": {
-    "@agx/core": "workspace:*"
+    "@agx-js/core": "workspace:*"
   },
   "peerDependencies": {}
 }

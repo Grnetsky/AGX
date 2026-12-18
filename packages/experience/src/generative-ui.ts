@@ -1,4 +1,4 @@
-import type { AGXCommand, GenerativeUIState } from '@agx/core'
+import type { AGXCommand, GenerativeUIState } from '@agx-js/core'
 import { createExperience, defineExperience, type ExperienceSource } from './base'
 import { normalizeFormSchema, type FormField } from './form'
 

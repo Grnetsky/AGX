@@ -1,5 +1,5 @@
 /**
- * @agx/protocol-agui — AG-UI protocol adapter for AGX.
+ * @agx-js/protocol-agui — AG-UI protocol adapter for AGX.
  */
 export * from './types'
 export * from './translator'

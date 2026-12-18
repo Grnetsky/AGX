@@ -7,7 +7,7 @@ import {
   type MessageState,
   type RunState,
   type VisibleMessageOptions,
-} from '@agx/core'
+} from '@agx-js/core'
 import { action, type ExperienceAction } from './actions'
 import { createExperience, defineExperience, type Dispatch, type ExperienceSource } from './base'
 import { formatLabel, getExperienceLabels } from './labels'

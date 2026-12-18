@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
 import { act, cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react'
 import { afterEach, describe, expect, it } from 'vitest'
-import { createTestAgent, fixtures, type Agent } from '@agx/core'
+import { createTestAgent, fixtures, type Agent } from '@agx-js/core'
 import {
   AGXToolCall,
   AgentChat,
@@ -13,7 +13,7 @@ import {
   useMessages,
   useToolCalls,
   type AGXComponents,
-} from '@agx/react'
+} from '@agx-js/react'
 import type { ReactNode } from 'react'
 
 afterEach(cleanup)
@@ -26,7 +26,7 @@ function wrap(agent: Agent, ui: ReactNode, components?: AGXComponents) {
   )
 }
 
-describe('@agx/react hooks', () => {
+describe('@agx-js/react hooks', () => {
   it('useMessages / useToolCalls / useAgentStatus follow state', () => {
     const agent = createTestAgent()
     function Probe() {
@@ -60,7 +60,7 @@ describe('@agx/react hooks', () => {
   })
 })
 
-describe('@agx/react components', () => {
+describe('@agx-js/react components', () => {
   it('renders streaming markdown messages, tool calls and typing indicator', () => {
     const agent = createTestAgent()
     wrap(agent, <AgentMessageList />)

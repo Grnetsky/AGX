@@ -1,7 +1,7 @@
 /**
  * AG-UI wire types (protocol 1.x).
  *
- * Declared locally so @agx/protocol-agui has zero runtime dependencies; they
+ * Declared locally so @agx-js/protocol-agui has zero runtime dependencies; they
  * mirror `@ag-ui/core` and are intentionally loose (unknown fields allowed).
  */
 

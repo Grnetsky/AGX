@@ -1,4 +1,4 @@
-import { selectActivities, type ActivityState, type MessageState } from '@agx/core'
+import { selectActivities, type ActivityState, type MessageState } from '@agx-js/core'
 import { createExperience, defineExperience, type ExperienceSource } from './base'
 import { formatLabel, getExperienceLabels, humanize } from './labels'
 

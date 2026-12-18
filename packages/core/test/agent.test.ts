@@ -16,7 +16,7 @@ import {
   type AgentMiddleware,
   type AgentMetric,
   type RunRequest,
-} from '@agx/core'
+} from '@agx-js/core'
 
 const tick = () => new Promise((r) => setTimeout(r, 0))
 

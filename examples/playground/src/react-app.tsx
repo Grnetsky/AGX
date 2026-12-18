@@ -1,6 +1,6 @@
 import { createRoot } from 'react-dom/client'
-import type { Agent } from '@agx/core'
-import { AgentChat, AgentProvider, AgentStatus, AgentTask, useAgentContext, useAgentTool } from '@agx/react'
+import type { Agent } from '@agx-js/core'
+import { AgentChat, AgentProvider, AgentStatus, AgentTask, useAgentContext, useAgentTool } from '@agx-js/react'
 
 /** Frontend tool registered from React — yet usable by every renderer, because it lives in AGX core. */
 function WeatherTool() {

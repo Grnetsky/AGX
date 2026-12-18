@@ -1,4 +1,4 @@
-import { selectLastRun, type ActivityState, type RunState } from '@agx/core'
+import { selectLastRun, type ActivityState, type RunState } from '@agx-js/core'
 import { createExperience, defineExperience, type ExperienceSource } from './base'
 import { extractItems } from './activity'
 import { humanize } from './labels'

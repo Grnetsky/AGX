@@ -15,7 +15,7 @@ import {
   type AdapterInput,
   type AGXEventInit,
   type RunRequest,
-} from '@agx/core'
+} from '@agx-js/core'
 import { buildRunAgentInput, type ResumeStrategy } from './serializer'
 import { readNDJSON, readSSE } from './sse'
 import { AGUITranslator, type CustomEventMapper } from './translator'

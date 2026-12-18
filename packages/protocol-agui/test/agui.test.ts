@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest'
-import { createAgent, getMessageText, selectMessages, type AGXEventInit, type RunRequest, createInitialState } from '@agx/core'
+import { createAgent, getMessageText, selectMessages, type AGXEventInit, type RunRequest, createInitialState } from '@agx-js/core'
 import {
   AGUIAdapter,
   AGUIClientAdapter,
@@ -9,7 +9,7 @@ import {
   SSEParser,
   type AGUIBaseEvent,
   type RunAgentInput,
-} from '@agx/protocol-agui'
+} from '@agx-js/protocol-agui'
 
 function sseResponse(events: unknown[], { split = 7, status = 200 } = {}): Response {
   const text = events.map((e) => `data: ${JSON.stringify(e)}\n\n`).join('')

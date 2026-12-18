@@ -6,7 +6,7 @@
  * React composer and a <agx-composer> element behave identically.
  */
 
-import type { AgentStatus, MessageContent } from '@agx/core'
+import type { AgentStatus, MessageContent } from '@agx-js/core'
 import { Observable, type ExperienceSource } from './base'
 import { getExperienceLabels } from './labels'
 

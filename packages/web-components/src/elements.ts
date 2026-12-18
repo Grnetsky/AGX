@@ -7,10 +7,10 @@
  *   </agx-provider>
  *
  * Elements render into light DOM with the shared `agx-*` classes, so the
- * same @agx/theme stylesheet styles them.
+ * same @agx-js/theme stylesheet styles them.
  */
 
-import { stringifyResult, type Agent } from '@agx/core'
+import { stringifyResult, type Agent } from '@agx-js/core'
 import {
   activityExperience,
   agentExperience,
@@ -47,7 +47,7 @@ import {
   type ProgressExperience,
   type TaskExperience,
   type ToolExperience,
-} from '@agx/experience'
+} from '@agx-js/experience'
 import { h, patchHost, type VChild, type VElement } from './vdom'
 
 /* ------------------------------------------------------------------ */

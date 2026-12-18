@@ -1,5 +1,5 @@
 import { memo, useMemo, type ReactNode } from 'react'
-import { parseMarkdown, type MdBlock, type MdInline } from '@agx/experience'
+import { parseMarkdown, type MdBlock, type MdInline } from '@agx-js/experience'
 
 function renderInline(nodes: MdInline[], key = ''): ReactNode[] {
   return nodes.map((n, i) => {

@@ -1,5 +1,5 @@
 {
-  "name": "@agx/devtools",
+  "name": "@agx-js/devtools",
   "version": "0.1.0",
   "description": "AGX devtools: event timeline, state inspector, replay.",
   "license": "MIT",
@@ -22,7 +22,7 @@
     "build": "tsup src/index.ts --format esm,cjs --clean --sourcemap  && tsc -p tsconfig.build.json"
   },
   "dependencies": {
-    "@agx/core": "workspace:*"
+    "@agx-js/core": "workspace:*"
   },
   "peerDependencies": {}
 }

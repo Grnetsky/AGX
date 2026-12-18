@@ -47,28 +47,28 @@ importers:
 
   examples/playground:
     dependencies:
-      '@agx/core':
+      '@agx-js/core':
         specifier: workspace:*
         version: link:../../packages/core
-      '@agx/devtools':
+      '@agx-js/devtools':
         specifier: workspace:*
         version: link:../../packages/devtools
-      '@agx/experience':
+      '@agx-js/experience':
         specifier: workspace:*
         version: link:../../packages/experience
-      '@agx/protocol-agui':
+      '@agx-js/protocol-agui':
         specifier: workspace:*
         version: link:../../packages/protocol-agui
-      '@agx/react':
+      '@agx-js/react':
         specifier: workspace:*
         version: link:../../packages/react
-      '@agx/theme':
+      '@agx-js/theme':
         specifier: workspace:*
         version: link:../../packages/theme
-      '@agx/vue':
+      '@agx-js/vue':
         specifier: workspace:*
         version: link:../../packages/vue
-      '@agx/web-components':
+      '@agx-js/web-components':
         specifier: workspace:*
         version: link:../../packages/web-components
       react:
@@ -92,28 +92,28 @@ importers:
 
   packages/devtools:
     dependencies:
-      '@agx/core':
+      '@agx-js/core':
         specifier: workspace:*
         version: link:../core
 
   packages/experience:
     dependencies:
-      '@agx/core':
+      '@agx-js/core':
         specifier: workspace:*
         version: link:../core
 
   packages/protocol-agui:
     dependencies:
-      '@agx/core':
+      '@agx-js/core':
         specifier: workspace:*
         version: link:../core
 
   packages/react:
     dependencies:
-      '@agx/core':
+      '@agx-js/core':
         specifier: workspace:*
         version: link:../core
-      '@agx/experience':
+      '@agx-js/experience':
         specifier: workspace:*
         version: link:../experience
       react:
@@ -124,10 +124,10 @@ importers:
 
   packages/vue:
     dependencies:
-      '@agx/core':
+      '@agx-js/core':
         specifier: workspace:*
         version: link:../core
-      '@agx/experience':
+      '@agx-js/experience':
         specifier: workspace:*
         version: link:../experience
       vue:
@@ -136,10 +136,10 @@ importers:
 
   packages/web-components:
     dependencies:
-      '@agx/core':
+      '@agx-js/core':
         specifier: workspace:*
         version: link:../core
-      '@agx/experience':
+      '@agx-js/experience':
         specifier: workspace:*
         version: link:../experience
 

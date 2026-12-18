@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
-import { createTestAgent, fixtures } from '@agx/core'
+import { createTestAgent, fixtures } from '@agx-js/core'
 import {
   computeExperience,
   createAgentExperience,
@@ -19,7 +19,7 @@ import {
   setExperienceLabels,
   toolExperience,
   zhCN,
-} from '@agx/experience'
+} from '@agx-js/experience'
 
 afterEach(() => setExperienceLabels(en))
 
@@ -250,7 +250,7 @@ describe('task / progress / agent / errors / generative ui', () => {
   })
 })
 
-import { parseMarkdown, parseInline } from '@agx/experience'
+import { parseMarkdown, parseInline } from '@agx-js/experience'
 
 describe('markdown', () => {
   it('parses blocks and inline', () => {

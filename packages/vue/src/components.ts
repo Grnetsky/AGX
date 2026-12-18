@@ -1,5 +1,5 @@
 /**
- * Default Vue renderers — same experiences, same `agx-*` markup as @agx/react.
+ * Default Vue renderers — same experiences, same `agx-*` markup as @agx-js/react.
  * Written with render functions so no SFC compiler is required.
  */
 
@@ -18,7 +18,7 @@ import {
   type VNode,
   type VNodeChild,
 } from 'vue'
-import { stringifyResult, type Agent } from '@agx/core'
+import { stringifyResult, type Agent } from '@agx-js/core'
 import {
   fileToAttachment,
   parseMarkdown,
@@ -32,7 +32,7 @@ import {
   type MessageExperience,
   type MessagePart,
   type ToolExperience,
-} from '@agx/experience'
+} from '@agx-js/experience'
 import {
   provideAgent,
   resolveByName,

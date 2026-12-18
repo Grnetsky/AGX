@@ -1,5 +1,5 @@
 /**
- * @agx/theme — design tokens + helpers. The stylesheet lives in `@agx/theme/agx.css`.
+ * @agx-js/theme — design tokens + helpers. The stylesheet lives in `@agx-js/theme/agx.css`.
  */
 
 export interface AGXThemeTokens {

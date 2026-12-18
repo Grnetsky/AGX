@@ -1,6 +1,6 @@
 import { createContext, useContext, useMemo, type ComponentType, type ReactNode } from 'react'
-import type { Agent } from '@agx/core'
-import type { GenerativeUIExperience, ToolExperience, MessageExperience } from '@agx/experience'
+import type { Agent } from '@agx-js/core'
+import type { GenerativeUIExperience, ToolExperience, MessageExperience } from '@agx-js/experience'
 
 export interface ToolRendererProps {
   experience: ToolExperience

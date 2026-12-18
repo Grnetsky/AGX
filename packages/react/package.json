@@ -1,5 +1,5 @@
 {
-  "name": "@agx/react",
+  "name": "@agx-js/react",
   "version": "0.1.0",
   "description": "React renderer for AGX.",
   "license": "MIT",
@@ -22,8 +22,8 @@
     "build": "tsup src/index.ts --format esm,cjs --clean --sourcemap --external react && tsc -p tsconfig.build.json"
   },
   "dependencies": {
-    "@agx/core": "workspace:*",
-    "@agx/experience": "workspace:*"
+    "@agx-js/core": "workspace:*",
+    "@agx-js/experience": "workspace:*"
   },
   "peerDependencies": {
     "react": ">=18"

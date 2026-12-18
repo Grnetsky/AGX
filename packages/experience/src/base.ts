@@ -9,8 +9,8 @@
  * a new snapshot when something relevant changed.
  */
 
-import type { AGXCommand, AgentState } from '@agx/core'
-import { shallowEqual } from '@agx/core'
+import type { AGXCommand, AgentState } from '@agx-js/core'
+import { shallowEqual } from '@agx-js/core'
 
 /** The minimal agent surface experiences need (Agent satisfies it). */
 export interface ExperienceSource {

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { applyPatch, createPatch, JsonPatchError, parsePartialJson } from '@agx/core'
+import { applyPatch, createPatch, JsonPatchError, parsePartialJson } from '@agx-js/core'
 
 describe('parsePartialJson', () => {
   it.each([

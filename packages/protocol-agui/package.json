@@ -1,5 +1,5 @@
 {
-  "name": "@agx/protocol-agui",
+  "name": "@agx-js/protocol-agui",
   "version": "0.1.0",
   "description": "AG-UI protocol adapter for AGX.",
   "license": "MIT",
@@ -22,7 +22,7 @@
     "build": "tsup src/index.ts --format esm,cjs --clean --sourcemap  && tsc -p tsconfig.build.json"
   },
   "dependencies": {
-    "@agx/core": "workspace:*"
+    "@agx-js/core": "workspace:*"
   },
   "peerDependencies": {}
 }

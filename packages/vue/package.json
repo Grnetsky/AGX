@@ -1,5 +1,5 @@
 {
-  "name": "@agx/vue",
+  "name": "@agx-js/vue",
   "version": "0.1.0",
   "description": "Vue 3 renderer for AGX.",
   "license": "MIT",
@@ -22,8 +22,8 @@
     "build": "tsup src/index.ts --format esm,cjs --clean --sourcemap --external vue && tsc -p tsconfig.build.json"
   },
   "dependencies": {
-    "@agx/core": "workspace:*",
-    "@agx/experience": "workspace:*"
+    "@agx-js/core": "workspace:*",
+    "@agx-js/experience": "workspace:*"
   },
   "peerDependencies": {
     "vue": ">=3.3"

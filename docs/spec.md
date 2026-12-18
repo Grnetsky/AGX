@@ -274,7 +274,7 @@ AGX 分为五层。
 核心包：
 
 ```text
-@agx/core
+@agx-js/core
 ```
 
 负责：
@@ -626,7 +626,7 @@ AGX 应采用：
 例如：
 
 ```ts
-import { createAgent } from '@agx/core'
+import { createAgent } from '@agx-js/core'
 
 const agent = createAgent({
   adapter
@@ -640,9 +640,9 @@ agent.subscribe(state => {
 UI 是可选的：
 
 ```text
-@agx/react
-@agx/vue
-@agx/web-components
+@agx-js/react
+@agx-js/vue
+@agx-js/web-components
 ```
 
 ---
@@ -650,7 +650,7 @@ UI 是可选的：
 # 14. React
 
 ```text
-@agx/react
+@agx-js/react
 ```
 
 负责：
@@ -689,7 +689,7 @@ const status = useAgentStatus()
 # 15. Vue
 
 ```text
-@agx/vue
+@agx-js/vue
 ```
 
 例如：
@@ -721,7 +721,7 @@ const status = useAgentStatus()
 为了实现真正的跨框架能力，可以提供：
 
 ```text
-@agx/web-components
+@agx-js/web-components
 ```
 
 例如：
@@ -965,7 +965,7 @@ DevTools
 未来可以提供：
 
 ```text
-@agx/devtools
+@agx-js/devtools
 ```
 
 类似 Redux DevTools。
@@ -1056,34 +1056,34 @@ agx/
 最终可以形成：
 
 ```text
-@agx/core
+@agx-js/core
 
-@agx/protocol-agui
+@agx-js/protocol-agui
 
-@agx/experience
+@agx-js/experience
 
-@agx/react
+@agx-js/react
 
-@agx/vue
+@agx-js/vue
 
-@agx/web-components
+@agx-js/web-components
 
-@agx/devtools
+@agx-js/devtools
 
-@agx/theme
+@agx-js/theme
 ```
 
 最小使用：
 
 ```ts
-import { createAgent } from '@agx/core'
-import { AGUIAdapter } from '@agx/protocol-agui'
+import { createAgent } from '@agx-js/core'
+import { AGUIAdapter } from '@agx-js/protocol-agui'
 ```
 
 React：
 
 ```ts
-import { AgentProvider } from '@agx/react'
+import { AgentProvider } from '@agx-js/react'
 ```
 
 ---
@@ -1420,9 +1420,9 @@ AGX 最重要的不是提供几个 Chat Component。
 MVP 只实现：
 
 ```text
-@agx/core
-@agx/protocol-agui
-@agx/react
+@agx-js/core
+@agx-js/protocol-agui
+@agx-js/react
 ```
 
 能力：
@@ -1486,10 +1486,10 @@ Persistence
 建立完整 Agent UI Runtime：
 
 ```text
-@agx/devtools
-@agx/theme
-@agx/generative-ui
-@agx/agent-runtime
+@agx-js/devtools
+@agx-js/theme
+@agx-js/generative-ui
+@agx-js/agent-runtime
 ```
 
 并支持：

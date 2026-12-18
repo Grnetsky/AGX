@@ -6,14 +6,14 @@ const pkg = (name: string) => fileURLToPath(new URL(`./packages/${name}/src/inde
 export default defineConfig({
   resolve: {
     alias: {
-      '@agx/core': pkg('core'),
-      '@agx/protocol-agui': pkg('protocol-agui'),
-      '@agx/experience': pkg('experience'),
-      '@agx/react': pkg('react'),
-      '@agx/vue': pkg('vue'),
-      '@agx/web-components': pkg('web-components'),
-      '@agx/devtools': pkg('devtools'),
-      '@agx/theme': pkg('theme'),
+      '@agx-js/core': pkg('core'),
+      '@agx-js/protocol-agui': pkg('protocol-agui'),
+      '@agx-js/experience': pkg('experience'),
+      '@agx-js/react': pkg('react'),
+      '@agx-js/vue': pkg('vue'),
+      '@agx-js/web-components': pkg('web-components'),
+      '@agx-js/devtools': pkg('devtools'),
+      '@agx-js/theme': pkg('theme'),
     },
   },
   test: {

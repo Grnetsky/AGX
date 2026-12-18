@@ -1,7 +1,7 @@
 /**
  * Default React renderers. Every component is a thin view over an
- * Experience model from @agx/experience — no agent logic lives here.
- * Class names follow the shared `agx-*` vocabulary styled by @agx/theme.
+ * Experience model from @agx-js/experience — no agent logic lives here.
+ * Class names follow the shared `agx-*` vocabulary styled by @agx-js/theme.
  */
 
 import {
@@ -14,7 +14,7 @@ import {
   type FormEvent,
   type ReactNode,
 } from 'react'
-import { stringifyResult } from '@agx/core'
+import { stringifyResult } from '@agx-js/core'
 import {
   fileToAttachment,
   type ActivityExperience,
@@ -25,7 +25,7 @@ import {
   type MessageExperience,
   type MessagePart,
   type ToolExperience,
-} from '@agx/experience'
+} from '@agx-js/experience'
 import { resolveByName, useAGXComponents } from './context'
 import {
   useActivityExperience,

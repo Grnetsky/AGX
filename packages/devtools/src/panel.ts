@@ -1,7 +1,7 @@
 /**
  * Drop-in devtools panel (vanilla DOM, isolated in a shadow root).
  *
- *   import { mountDevtoolsPanel } from '@agx/devtools'
+ *   import { mountDevtoolsPanel } from '@agx-js/devtools'
  *   mountDevtoolsPanel(agent)            // floating toggle button bottom-right
  *
  * Tabs: Timeline (events + commands, diff per event), State (JSON
@@ -9,7 +9,7 @@
  * (time-travel slider over the recorded log).
  */
 
-import type { Agent, AgentState } from '@agx/core'
+import type { Agent, AgentState } from '@agx-js/core'
 import { createDevtools, type AGXDevtools } from './devtools'
 import { buildStateTree, buildTimeline, type TreeNode } from './timeline'
 

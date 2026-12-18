@@ -15,7 +15,7 @@ import {
   type AgentState,
   type JsonPatchOperation,
   type Replayer,
-} from '@agx/core'
+} from '@agx-js/core'
 
 export interface RecordedEvent {
   index: number

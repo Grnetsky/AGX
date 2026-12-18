@@ -1,4 +1,4 @@
-import type { AGXCommand } from '@agx/core'
+import type { AGXCommand } from '@agx-js/core'
 import type { Dispatch } from './base'
 
 export type ActionIntent = 'primary' | 'danger' | 'default'

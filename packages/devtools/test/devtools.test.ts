@@ -1,11 +1,11 @@
 // @vitest-environment jsdom
 import { describe, expect, it } from 'vitest'
-import { createTestAgent, fixtures, normalizeEvent } from '@agx/core'
-import { buildStateTree, createDevtools, formatStateTree, formatTimeline, mountDevtoolsPanel } from '@agx/devtools'
+import { createTestAgent, fixtures, normalizeEvent } from '@agx-js/core'
+import { buildStateTree, createDevtools, formatStateTree, formatTimeline, mountDevtoolsPanel } from '@agx-js/devtools'
 
 const at = (h: number, m: number, s: number) => new Date(2026, 0, 1, h, m, s).getTime()
 
-describe('@agx/devtools', () => {
+describe('@agx-js/devtools', () => {
   it('formats a timeline like the spec', () => {
     const events = [
       { type: 'RUN_STARTED', timestamp: at(14, 21, 1), runId: 'r', payload: { runId: 'r' } },

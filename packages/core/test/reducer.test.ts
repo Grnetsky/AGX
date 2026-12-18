@@ -10,7 +10,7 @@ import {
   selectVisibleMessages,
   type AGXEventInit,
   type AgentState,
-} from '@agx/core'
+} from '@agx-js/core'
 
 function run(events: AGXEventInit[], initial?: AgentState): AgentState {
   return events.map((e) => normalizeEvent(e)).reduce(agentReducer, initial ?? createInitialState({ sessionId: 's1', now: 0 }))

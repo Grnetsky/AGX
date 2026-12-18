@@ -1,5 +1,5 @@
-import { createAgent, loggingMiddleware, persistenceMiddleware, type Agent } from '@agx/core'
-import { AGUIAdapter, AGUIStreamAdapter } from '@agx/protocol-agui'
+import { createAgent, loggingMiddleware, persistenceMiddleware, type Agent } from '@agx-js/core'
+import { AGUIAdapter, AGUIStreamAdapter } from '@agx-js/protocol-agui'
 // The very same scripted agent the Node server uses, but running in the browser.
 // @ts-expect-error plain JS module shared with examples/server
 import { runDemoAgent } from '../../shared/demo-agent.mjs'

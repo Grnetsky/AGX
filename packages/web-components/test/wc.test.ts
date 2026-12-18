@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
 import { beforeAll, afterEach, describe, expect, it } from 'vitest'
-import { createTestAgent, fixtures } from '@agx/core'
-import { defineAGXElements, h, patchChildren, setDefaultAgent, type AGXProvider } from '@agx/web-components'
+import { createTestAgent, fixtures } from '@agx-js/core'
+import { defineAGXElements, h, patchChildren, setDefaultAgent, type AGXProvider } from '@agx-js/web-components'
 
 const flush = async () => {
   for (let i = 0; i < 5; i++) await new Promise((r) => setTimeout(r, 0))

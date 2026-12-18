@@ -2,14 +2,14 @@
 import { mount, flushPromises } from '@vue/test-utils'
 import { describe, expect, it } from 'vitest'
 import { defineComponent, h, nextTick } from 'vue'
-import { createTestAgent, fixtures, type Agent } from '@agx/core'
-import { AgentComposer, AgentMessageList, AgentProvider, AGXToolCall, useAgentMessages, useAgentStatus, useToolCalls } from '@agx/vue'
+import { createTestAgent, fixtures, type Agent } from '@agx-js/core'
+import { AgentComposer, AgentMessageList, AgentProvider, AGXToolCall, useAgentMessages, useAgentStatus, useToolCalls } from '@agx-js/vue'
 
 function withAgent(agent: Agent, child: () => ReturnType<typeof h>, components?: Record<string, unknown>) {
   return mount(defineComponent({ setup: () => () => h(AgentProvider, { agent, components }, { default: child }) }), { attachTo: document.body })
 }
 
-describe('@agx/vue', () => {
+describe('@agx-js/vue', () => {
   it('composables track agent state', async () => {
     const agent = createTestAgent()
     const Probe = defineComponent({

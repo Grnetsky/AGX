@@ -75,7 +75,7 @@ async function* toolCall(name, args, signal, parentMessageId) {
 }
 
 /**
- * @param {import('@agx/protocol-agui').RunAgentInput} input
+ * @param {import('@agx-js/protocol-agui').RunAgentInput} input
  * @param {AbortSignal} [signal]
  */
 export async function* runDemoAgent(input, signal) {

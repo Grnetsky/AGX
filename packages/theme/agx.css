@@ -1,5 +1,5 @@
 /*
- * @agx/theme — default theme shared by every AGX renderer
+ * @agx-js/theme — default theme shared by every AGX renderer
  * (React, Vue, Web Components emit the same `agx-*` class names).
  *
  * Customise with CSS variables on any ancestor, e.g.
