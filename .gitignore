@@ -18,3 +18,9 @@ coverage
 # local
 .idea/
 examples/playground/dist
+
+# docs site
+docs/.vitepress/cache
+docs/.vitepress/dist
+.doc-check
+tutorial

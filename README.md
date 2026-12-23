@@ -4,7 +4,7 @@
 >
 > Protocol → State → Experience → Renderer. Agent capabilities are implemented once; UIs are implemented many times.
 
-See [`docs/spec.md`](docs/spec.md) for the full design.
+See [`docs/spec.md`](docs/spec.md) for the full design, and [`docs/technical/`](docs/technical/README.md) for implementation docs (中文技术文档：架构、状态模型、reducer、运行时、协议、渲染器、算法、扩展指南).
 
 ## Packages
 
