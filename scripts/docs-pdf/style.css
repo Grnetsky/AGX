@@ -1,0 +1,46 @@
+@page { size: A4; margin: 18mm 16mm 18mm 16mm; }
+html { font-size: 10.5pt; }
+body { font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", -apple-system, "Helvetica Neue", sans-serif;
+  line-height: 1.7; color: #1f2328; max-width: none; margin: 0; padding: 0; }
+.cover { padding-top: 70mm; break-after: page; page-break-after: always; }
+.cover h1 { font-size: 34pt; margin: 0; color: #4f46e5; border: 0; letter-spacing: 1px; }
+.cover .sub { font-size: 15pt; color: #444; margin-top: 10px; }
+.cover .meta { margin-top: 60px; color: #777; font-size: 10pt; line-height: 2; }
+.cover .flow { margin-top: 40px; font-family: "SF Mono", Menlo, monospace; font-size: 12pt; color: #4f46e5; }
+nav#TOC { page-break-after: always; }
+nav#TOC::before { content: "目录"; display: block; font-size: 20pt; font-weight: 700; margin-bottom: 14px; color: #111; }
+nav#TOC ul { list-style: none; padding-left: 0; margin: 0; }
+nav#TOC > ul > li { margin: 8px 0 2px; font-weight: 600; }
+nav#TOC ul ul { padding-left: 18px; font-weight: 400; }
+nav#TOC ul ul li { margin: 1px 0; font-size: 9.5pt; }
+nav#TOC ul ul ul { display: none; }
+nav#TOC a { color: #1f2328; text-decoration: none; }
+h1 { page-break-before: always; font-size: 20pt; color: #111; border-bottom: 2px solid #4f46e5; padding-bottom: 6px; margin-top: 0; }
+h2 { font-size: 14.5pt; margin-top: 1.6em; color: #111; border-bottom: 1px solid #e5e7eb; padding-bottom: 3px; }
+h3 { font-size: 12pt; margin-top: 1.3em; }
+h4 { font-size: 11pt; }
+h1, h2, h3, h4 { page-break-after: avoid; break-after: avoid; }
+a { color: #4f46e5; text-decoration: none; }
+code { font-family: "SF Mono", Menlo, Consolas, monospace; font-size: 0.86em; background: #f3f4f6; padding: 0.1em 0.35em; border-radius: 4px; }
+pre { background: #f6f8fa; border: 1px solid #e5e7eb; border-radius: 6px; padding: 9px 11px; font-size: 8.4pt; line-height: 1.5;
+  white-space: pre-wrap; word-break: break-word; page-break-inside: avoid; break-inside: avoid; }
+pre code { background: none; padding: 0; font-size: 1em; }
+div.sourceCode { margin: 0.8em 0; }
+table { border-collapse: collapse; width: 100%; margin: 0.9em 0; font-size: 9pt; page-break-inside: auto; }
+tr { page-break-inside: avoid; break-inside: avoid; }
+th, td { border: 1px solid #d0d7de; padding: 4px 7px; vertical-align: top; text-align: left; }
+th { background: #f3f4f6; }
+td code, th code { font-size: 0.85em; word-break: break-word; }
+blockquote { border-left: 4px solid #c7d2fe; margin: 0.8em 0; padding: 2px 12px; color: #444; background: #f8f8ff; }
+blockquote p { margin: 0.4em 0; }
+ul, ol { padding-left: 1.5em; }
+li { margin: 2px 0; }
+hr { display: none; }
+/* syntax highlighting (pandoc) */
+code span.kw, code span.cf { color: #cf222e; } code span.st, code span.ss { color: #0a3069; }
+code span.co { color: #6e7781; font-style: italic; } code span.dv, code span.fl, code span.bn { color: #0550ae; }
+code span.fu { color: #8250df; } code span.dt { color: #953800; } code span.op { color: #24292f; }
+code span.at { color: #116329; } code span.va { color: #24292f; } code span.cn { color: #0550ae; }
+@page { @bottom-center { content: counter(page) " / " counter(pages); font-size: 8pt; color: #888; font-family: -apple-system, sans-serif; }
+        @bottom-left { content: "AGX 技术文档"; font-size: 8pt; color: #888; font-family: "PingFang SC", sans-serif; } }
+@page :first { @bottom-center { content: none; } @bottom-left { content: none; } }
